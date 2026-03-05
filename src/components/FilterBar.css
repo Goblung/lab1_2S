@@ -1,0 +1,78 @@
+.filter-bar {
+  background-color: #ffcccc;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  border-radius: 4px;
+}
+
+.filter-group {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.filter-group-left {
+  justify-content: flex-start;
+}
+
+.filter-group-right {
+  justify-content: flex-end;
+}
+
+.filter-item {
+  color: #666;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  user-select: none;
+  display: inline-block;
+  white-space: nowrap;
+  position: relative;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  /* Фиксируем размеры - используем одинаковый font-weight для всех */
+  line-height: 1.5;
+  /* Убираем все эффекты, которые могут влиять на размер */
+  border: none;
+  background: transparent;
+  outline: none;
+  /* Фиксируем размер текста */
+  text-rendering: optimizeSpeed;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.filter-item:not(.active) {
+  font-weight: 500;
+  color: #666;
+}
+
+.filter-item:hover:not(.active) {
+  color: #333;
+}
+
+.filter-item.active {
+  color: #000;
+  font-weight: 500;
+  /* Активный элемент с тем же font-weight, размер не меняется */
+}
+
+/* Убираем все эффекты при клике и фокусе */
+.filter-item:focus,
+.filter-item:active,
+.filter-item:focus-visible {
+  outline: none;
+  border: none;
+  background: transparent;
+  box-shadow: none;
+}
+
+/* Убираем стандартные стили браузера */
+.filter-item::-moz-focus-inner {
+  border: 0;
+  padding: 0;
+}

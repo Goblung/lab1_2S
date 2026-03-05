@@ -1,0 +1,25 @@
+.todo-list {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #ffffff;
+  min-height: 100vh;
+}
+
+.add-task-button {
+  display: block;
+  margin: 30px auto;
+  padding: 12px 24px;
+  background-color: #ffcccc;
+  border: 2px solid #ff9999;
+  border-radius: 8px;
+  color: #000;
+  font-size: 16px;
+  font-weight: 400;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.add-task-button:hover {
+  background-color: #ffb3b3;
+}

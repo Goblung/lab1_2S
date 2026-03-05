@@ -1,0 +1,109 @@
+.editable-cell {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 12px;
+  min-width: 120px;
+  position: relative;
+}
+
+.display-cell {
+  user-select: none;
+}
+
+.display-cell.status-active {
+  background-color: #ffcccc;
+}
+
+.display-cell.status-completed {
+  background-color: #ccffcc;
+}
+
+.cell-value {
+  flex: 1;
+}
+
+.dropdown-icon {
+  font-size: 10px;
+  color: #666;
+}
+
+.status-active {
+  background-color: #ffcccc;
+  color: #000;
+}
+
+.status-completed {
+  background-color: #ccffcc;
+  color: #000;
+}
+
+.select-cell,
+.date-cell,
+.text-cell {
+  padding: 0;
+}
+
+.status-select {
+  width: 100%;
+  padding: 4px 8px;
+  border: none;
+  border-radius: 12px;
+  background-color: inherit;
+  color: inherit;
+  font-size: inherit;
+  cursor: pointer;
+  appearance: none;
+  padding-right: 25px;
+}
+
+.status-select:focus {
+  outline: 2px solid #ff9999;
+  outline-offset: 2px;
+}
+
+.date-input,
+.text-input {
+  width: 100%;
+  padding: 4px 8px;
+  border: none;
+  border-radius: 12px;
+  font-size: inherit;
+  background-color: transparent;
+}
+
+.date-input.status-active {
+  background-color: #ffcccc;
+}
+
+.date-input.status-completed {
+  background-color: #ccffcc;
+}
+
+.date-input:focus,
+.text-input:focus {
+  outline: 2px solid #ff9999;
+  outline-offset: 2px;
+}
+
+.date-cell.status-active {
+  background-color: #ffcccc;
+  padding: 4px 8px;
+  border-radius: 12px;
+}
+
+.date-cell.status-completed {
+  background-color: #ccffcc;
+  padding: 4px 8px;
+  border-radius: 12px;
+}
+
+.select-cell.status-active .status-select {
+  background-color: #ffcccc;
+}
+
+.select-cell.status-completed .status-select {
+  background-color: #ccffcc;
+}
